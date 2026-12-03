@@ -141,6 +141,7 @@ a[href]:focus-visible, a[href]:hover{
 .schedule-card p,
 .schedule-card li {
   font-size: 16px;
+  font-weight: bold;
 }
 
 .artist-card {
@@ -167,6 +168,7 @@ a[href]:focus-visible, a[href]:hover{
 .artist-card p,
 .artist-card li {
   font-size: 16px;
+  font-weight: bold;
 }
 
 .footer {
