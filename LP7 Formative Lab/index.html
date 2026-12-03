@@ -10,30 +10,30 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-..." crossorigin="anonymous"></script>
 
 <body>
-<header>
- <nav class="navbar navbar-expand-lg navbar-light bg-danger" data-bs-theme="dark">
-   <a class="navbar-brand" href="#">Wisconsin State Fair</a>
-   <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-     <span class="navbar-toggler-icon"></span>
-   </button>
-   <div class="collapse navbar-collapse" id="navbarNav">
-     <ul class="navbar-nav">
-       <li class="nav-item active">
-         <a class="nav-link" href="#">Home</a>
-       </li>
-       <li class="nav-item">
-         <a class="nav-link" href="#">Schedule</a>
-       </li>
-       <li class="nav-item">
-         <a class="nav-link" href="#">Tickets</a>
-       </li>
-       <li class="nav-item">
-          <a class="nav-link" href="#">Map</a>
-       </li>
-     </ul>
-    </div>
- </nav>
+
+<header class="py-5 text-center bg-danger text-white">
+  <div class="container">
+    <h1>Wisconsin State Fair</h1>
+  </div>
 </header>
+
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCentered">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarCentered">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Schedule</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Tickets</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Map</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
 
 <main class="container-md bg-none text-black p-4 my-3">
 
@@ -42,14 +42,14 @@
   <div class="card">
   <div class="card-body">
     <h3 class="fw-bold">Gates and Grounds</h3>
-    <p class="lead">Gates open at 8:00 AM daily. Midway rides run 11:00 AM until close.</p>
+    <p>Gates open at 8:00 AM daily. Midway rides run 11:00 AM until close.</p>
   </div>
 </div>
 
   <div class="card">
   <div class="card-body">
     <h3 class="fw-bold">Live Music - Main Stage</h3>
-    <ul class="lead">
+    <ul>
       <li>12:00 PM - The Cream City Ramblers</li>
       <li>3:00 PM - Dairyland Brass Band</li>
       <li>7:00 PM - Headliner Concert</li>
@@ -60,31 +60,28 @@
   <div class="card">
   <div class="card-body">
   <h3 class="fw-bold">Cream Puff Pavilion</h3>
-    <p class="lead">Open 8:00 AM - 10:00 PM. Lines are shortest before 11:00 AM.</p>
+    <p>Open 8:00 AM - 10:00 PM. Lines are shortest before 11:00 AM.</p>
 
     <h3 class="fw-bold">Livestock Barns</h3>
-    <p class="lead">Dairy cattle judging runs all day in the Coliseum. 4-H exhibits open 9:00 AM - 8:00 PM.</p>
+    <p>Dairy cattle judging runs all day in the Coliseum. 4-H exhibits open 9:00 AM - 8:00 PM.</p>
 
     <h3 class="fw-bold">Midway & Games</h3>
-    <p class="lead">Ferris wheel, log flume, and classic carnival games open 11:00 AM until close.</p>
+    <p>Ferris wheel, log flume, and classic carnival games open 11:00 AM until close.</p>
   </div>
   </div>
 
 <div class="container">
   <div class="col-md-6 mx-auto">
-    <div id="smallCarousel" class="carousel slide small-carousel" data-bs-ride="carousel">
+    <div id="smallCarousel" class="carousel slide small-carousel">
       <div class="carousel-inner">
         <div class="carousel-item active">
           <img src="cream-puffs.jpg" class="d-block w-100" alt="Slide 1"><!--Image by <a href="https://pixabay.com/users/lawjr-4448871/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=4492719">Larry White</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=4492719">Pixabay</a>-->
-          <h5 class="bold">Cream Puff Pavilion</h5>
         </div>
         <div class="carousel-item">
           <img src="livestock.jpg" class="d-block w-100" alt="Slide 2"><!--Image by <a href="https://pixabay.com/users/alexas_fotos-686414/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=3383624">Alexa</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=3383624">Pixabay</a>-->
-          <h5 class="bold">Livestock Barns</h5>
         </div>
         <div class="carousel-item">
           <img src="ferris-wheel.jpg" class="d-block w-100" alt="Slide 3"><!--Image by <a href="https://pixabay.com/users/kickel-media-pool-3544855/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=4697996">Martin Kickel</a> from <a href="https://pixabay.com//?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=4697996">Pixabay</a>-->
-          <h5 class="bold">Midway & Games</h5>
         </div>
       </div>
       <button class="carousel-control-prev" type="button" data-bs-target="#smallCarousel" data-bs-slide="prev">
@@ -103,14 +100,14 @@
 <div class="card">
   <div class="card-body">
   <h3 class="fw-bold">Buy Tickets</h3>
-  <p class="lead">Advance Tickets save $5 at the gate.</p>
-  <a href="#" class="lead">Get Tickets</a>
+  <p>Advance Tickets save $5 at the gate.</p>
+  <a href="#">Get Tickets</a>
 
   <h3 class="fw-bold">Weather Today</h3>
-  <p class="lead">82&deg;F, sunny, light breeze off the midway.</p>
+  <p>82&deg;F, sunny, light breeze off the midway.</p>
 
   <h3 class="fw-bold">Parking</h3>
-  <p class="lead">Lots open at 7:00 AM. $12 per vehicle, cash or card.</p>
+  <p>Lots open at 7:00 AM. $12 per vehicle, cash or card.</p>
 </div>
 </div>
 
