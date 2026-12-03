@@ -143,6 +143,32 @@ a[href]:focus-visible, a[href]:hover{
   font-size: 16px;
 }
 
+.artist-card {
+  border: 0.5px solid lightgray;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 4px 4px 8px #5B2A9B;
+  transition: box-shadow 0.3s ease-in-out;
+}
+
+.artist-card:hover, .artist-card:focus-visible {
+  box-shadow: 4px 4px 8px #536AED;
+}
+
+.artist-card h3 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #5B2A9B;
+}
+
+.artist-card p,
+.artist-card li {
+  font-size: 16px;
+}
+
 .footer {
   grid-area: footer;
   background: #536AED;
